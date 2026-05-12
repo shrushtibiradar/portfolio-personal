@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Personal Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">Portfolio</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+
+  <div class="hero-text">
+    <h1>Hello, I'm <span>shrushti biradar</span></h1>
+    <h2>Web Developer </h2>
+
+    <p>
+      I build modern, responsive and attractive websites
+      using HTML, CSS, JavaScript 
+    </p>
+
+    <button onclick="scrollToContact()">Hire Me</button>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://i.imgur.com/2DhmtJ4.png" alt="Profile">
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+
+  <h2 class="section-title">About Me</h2>
+
+  <div class="about-container">
+
+    <div class="about-text">
+      <p>
+        I am BCA student passionate about Web Development
+      </p>
+
+      <p>
+        I love creating responsive websites and intelligent applications
+        with modern UI/UX designs.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+  <h2 class="section-title">My Skills</h2>
+
+  <div class="skills-container">
+
+    <div class="skill-card">
+        <i class="fa-brands fa-html5"></i>
+      <h3>HTML</h3>
+    </div>
+
+    <div class="skill-card">
+      <i class="fa-brands fa-css3-alt"></i>
+      <h3>CSS</h3>
+    </div>
+
+    <div class="skill-card">
+      <i class="fa-brands fa-js"></i>
+      <h3>JavaScript</h3>
+    </div>
+
+    
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+
+  <h2 class="section-title">Projects</h2>
+
+  <div class="project-container">
+
+    <div class="project-card">
+      <h3>AI Stock Prediction</h3>
+      <p>
+        Developed an AI-based stock prediction system using Python,
+        Machine Learning and Flask.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>Food Ordering Website</h3>
+      <p>
+        Responsive food ordering website with login, cart
+        and payment features.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>Portfolio Website</h3>
+      <p>
+        Personal portfolio website using HTML, CSS and JavaScript.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section id="contact">
+
+  <h2 class="section-title">Contact Me</h2>
+
+  <div class="contact-form">
+
+    <input type="text" id="name" placeholder="Your Name">
+
+    <input type="email" id="email" placeholder="Your Email">
+
+    <textarea id="message" rows="6"
+    placeholder="Your Message"></textarea>
+
+    <button onclick="sendMessage()">Send Message</button>
+
+  </div>
+
+</section>
+
+<footer>
+  <p>shrushti biradar</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
